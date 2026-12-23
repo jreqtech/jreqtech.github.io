@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jreqtech.github.io/sitemap.xml
+Sitemap: https://jreqtech.github.io/dap-database/sitemap.xml
